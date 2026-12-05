@@ -5,7 +5,7 @@ export default function Events() {
   return (
     <section className="wedding-section" id="itinerary-section">
       <div className="section-header">
-        <span className="section-subtitle">Celebration Moments</span>
+        <span className="section-subtitle">{wedding.inShaAllah} &bull; Celebration Moments</span>
         <div className="section-title-wipe">
           <h2 className="section-title gold-foil">Wedding Itinerary</h2>
         </div>
@@ -49,6 +49,12 @@ export default function Events() {
           </div>
         ))}
       </div>
+
+      <p className="presentation-note">
+        <span className="presentation-note-line" aria-hidden="true"></span>
+        {wedding.presentationNote}
+        <span className="presentation-note-line" aria-hidden="true"></span>
+      </p>
     </section>
   );
 }

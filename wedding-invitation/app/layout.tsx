@@ -37,13 +37,13 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "Dr. Rabiya Sultana & Dr. Suhail Ahmed | Wedding Invitation",
+  title: "Kousar Fatima & Aleem Khan | Wedding Invitation",
   description:
-    "Together with their families, Dr. Rabiya Sultana and Dr. Suhail Ahmed invite you to their wedding celebrations — Nikah on Sunday, 29 November 2026 at Bangalore Palace, and Valima on 1 December 2026.",
+    "Together with their families, Kousar Fatima and Aleem Khan invite you to their wedding celebrations — Nikah on Thursday, 24 December 2026 at CMA Royal, Bengaluru, and Valima on Sunday, 27 December 2026 at Syed's Convention Hall, Bangarpet.",
   openGraph: {
-    title: "Rabiya & Suhail — Wedding Invitation",
+    title: "Kousar & Aleem — Wedding Invitation",
     description:
-      "Join us as we say Qubool Hai. Nikah · Sunday, 29 November 2026 · Bangalore Palace, Bengaluru.",
+      "In Sha Allah. Nikah · Thursday, 24 December 2026 · CMA Royal, Bengaluru.",
     type: "website",
   },
 };

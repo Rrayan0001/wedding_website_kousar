@@ -1,4 +1,4 @@
-import type { EventKind } from "@/lib/wedding";
+import { wedding, type EventKind } from "@/lib/wedding";
 
 export function SharedSvgDefs() {
   return (
@@ -39,7 +39,7 @@ export function SharedSvgDefs() {
           <circle cx="34" cy="34" r="31" fill="url(#waxGoldSealGrad)" stroke="#8c6d33" strokeWidth="1.2" />
           <circle cx="34" cy="34" r="26" fill="none" stroke="#f3e5ab" strokeWidth="0.9" strokeDasharray="2 2" />
           <circle cx="34" cy="34" r="23" fill="none" stroke="#6e5220" strokeWidth="1" />
-          <text x="34" y="40" textAnchor="middle" fontFamily="'Cinzel', serif" fontSize="18" fill="#3a0814" fontWeight="700" letterSpacing="1">RS</text>
+          <text x="34" y="40" textAnchor="middle" fontFamily="'Cinzel', serif" fontSize="18" fill="#3a0814" fontWeight="700" letterSpacing="1">{wedding.monogram}</text>
         </g>
       </defs>
     </svg>

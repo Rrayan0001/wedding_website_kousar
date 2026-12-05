@@ -128,9 +128,10 @@ export default function SaveTheDate() {
           <rect id="save-date-rect-stroke" x="3" y="3" width="364" height="174" rx="12" ry="12" fill="none" stroke="url(#goldMetallicGrad)" strokeWidth="2.2" />
           <rect x="9" y="9" width="352" height="162" rx="8" ry="8" fill="none" stroke="#c9a15b" strokeWidth="0.8" strokeOpacity="0.5" />
         </svg>
-        <p className="islamic-date-line">Nikah Ceremony &bull; Main Event</p>
+        <p className="islamic-date-line">{wedding.inShaAllah} &bull; Nikah Ceremony</p>
         <div className="main-wedding-date" id="stagger-date-text" aria-label={wedding.mainDate}>{wedding.mainDate}</div>
         <p className="wedding-city-tag">{wedding.mainTimePlace}</p>
+        <p className="secondary-date-tag">{wedding.valimaDate}</p>
       </div>
 
       <div className="countdown-grid" id="countdown-grid" aria-label="Countdown to wedding">

@@ -61,8 +61,13 @@ export default function Closing() {
       <p className="closing-message-box" id="closing-quote">{wedding.closingMessage}</p>
 
       <div className="compliments-box">
-        <div className="compliments-label">Best Compliments From</div>
-        <div className="compliments-names">Family &amp; Relatives</div>
+        <div className="compliments-label">{wedding.compliments.label}</div>
+        <div className="compliments-names">
+          {wedding.compliments.names.map((name) => (
+            <span className="compliments-name" key={name}>{name}</span>
+          ))}
+        </div>
+        <div className="compliments-closing">{wedding.compliments.closing}</div>
       </div>
 
       <DuaReveal />

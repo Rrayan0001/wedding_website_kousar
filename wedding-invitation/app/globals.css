@@ -896,6 +896,20 @@
       word-break: keep-all;
     }
 
+    .hero-degree {
+      display: block;
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-top: 2px;
+      color: var(--gold-dark);
+      -webkit-text-fill-color: var(--gold-dark);
+      background: none;
+      white-space: nowrap;
+    }
+
     .couple-ampersand {
       font-family: var(--font-body);
       font-style: italic;
@@ -912,6 +926,16 @@
       height: 22px;
       margin: 2px auto 14px;
       display: block;
+    }
+
+    .hero-inshaallah {
+      font-family: var(--font-display);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2.6px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin: 2px 0 10px;
     }
 
     .hero-cta-box {
@@ -1021,10 +1045,10 @@
 
     .main-wedding-date {
       font-family: var(--font-display);
-      font-size: clamp(14px, 4.1vw, 17.5px);
+      font-size: clamp(13px, 3.6vw, 15.5px);
       font-weight: 700;
       color: var(--burgundy-deep);
-      letter-spacing: 1.1px;
+      letter-spacing: 0.8px;
       margin-bottom: 6px;
       line-height: 1.4;
       white-space: nowrap;
@@ -1042,6 +1066,150 @@
       font-weight: 600;
       color: var(--gold-dark);
       letter-spacing: 0.5px;
+    }
+
+    .secondary-date-tag {
+      font-family: var(--font-display);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--maroon);
+      margin-top: 6px;
+      opacity: 0.85;
+    }
+
+    /* ===== Invitation Letter ===== */
+    .invitation-letter-card {
+      position: relative;
+      max-width: 366px;
+      margin: 0 auto;
+      padding: 30px 22px 26px;
+      text-align: center;
+      background: rgba(251, 246, 239, 0.95);
+      border-radius: 14px;
+      box-shadow:
+        0 12px 30px rgba(74, 13, 29, 0.08),
+        inset 0 0 22px rgba(201, 161, 91, 0.12);
+      overflow: hidden;
+    }
+
+    .invitation-letter-card::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(201, 161, 91, 0.4);
+      border-radius: 10px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .invitation-letter-card::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 280px;
+      height: 280px;
+      margin: -140px 0 0 -140px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, rgba(201, 161, 91, 0.16) 0 1px, transparent 2px) 0 0 / 22px 22px,
+        radial-gradient(circle, rgba(181, 69, 95, 0.08) 0 1px, transparent 2px) 11px 11px / 22px 22px;
+      opacity: 0.55;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .invitation-letter-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter-bismillah {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 13px;
+      color: var(--gold-dark);
+      line-height: 1.45;
+      margin-bottom: 14px;
+    }
+
+    .letter-host {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      color: var(--maroon);
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .letter-host-detail {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-style: italic;
+      color: var(--ink);
+      opacity: 0.75;
+      margin-top: 2px;
+    }
+
+    .letter-request {
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--ink);
+      line-height: 1.45;
+      margin: 14px 0;
+    }
+
+    .letter-couple-block {
+      margin: 10px 0;
+    }
+
+    .letter-name {
+      display: block;
+      font-family: var(--font-hand);
+      font-size: clamp(28px, 8vw, 34px);
+      line-height: 1.2;
+      font-weight: 400;
+      padding: 0 2px;
+    }
+
+    .letter-degree {
+      display: inline-block;
+      margin-left: 5px;
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: var(--gold-dark);
+      -webkit-text-fill-color: var(--gold-dark);
+      vertical-align: middle;
+    }
+
+    .letter-lineage {
+      font-family: var(--font-body);
+      font-size: 13px;
+      line-height: 1.45;
+      color: #523138;
+      margin-top: 3px;
+    }
+
+    .letter-with {
+      font-family: var(--font-hand);
+      font-size: 22px;
+      color: var(--maroon);
+      margin: 10px 0 2px;
+    }
+
+    .letter-inshaallah {
+      font-family: var(--font-display);
+      font-size: 9px;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-top: 16px;
     }
 
     .countdown-grid {
@@ -1248,6 +1416,28 @@
       transform: translateY(10px);
     }
 
+    .presentation-note {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 26px auto 0;
+      max-width: 330px;
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--maroon);
+    }
+
+    .presentation-note-line {
+      display: block;
+      width: 30px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
     .palace-stage {
       position: relative;
       max-width: 380px;
@@ -1312,10 +1502,25 @@
     }
 
     .compliments-names {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
       font-family: var(--font-body);
-      font-size: 17.5px;
+      font-size: 17px;
       font-weight: 700;
       color: var(--maroon);
+    }
+
+    .compliments-name {
+      display: block;
+    }
+
+    .compliments-closing {
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 10px;
     }
 
     .wedding-footer {

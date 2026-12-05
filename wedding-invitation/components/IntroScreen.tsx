@@ -219,7 +219,7 @@ export default function IntroScreen() {
           </div>
 
           {/* supertitle */}
-          <p className="i-super">With the Grace of Allah</p>
+          <p className="i-super">{wedding.bride.firstName} weds {wedding.groom.firstName}</p>
 
           {/* bismillah */}
           <p className="i-bismillah" lang="ar">{wedding.bismillah}</p>
@@ -244,6 +244,8 @@ export default function IntroScreen() {
             <span className="i-amp">&amp;</span>
             <span className="i-name">{wedding.groom.fullName}</span>
           </div>
+
+          <p className="i-dates">{wedding.cardDates}</p>
 
           {/* tap CTA */}
           <div className={`i-cta ${isOpening ? "i-cta--gone" : ""}`}>

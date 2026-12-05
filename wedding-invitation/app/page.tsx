@@ -1,5 +1,6 @@
 import IntroScreen from "@/components/IntroScreen";
 import Hero from "@/components/Hero";
+import InvitationLetter from "@/components/InvitationLetter";
 import SaveTheDate from "@/components/SaveTheDate";
 import Events from "@/components/Events";
 import Closing from "@/components/Closing";
@@ -30,6 +31,7 @@ export default function Home() {
 
       <main className="phone-viewport" id="main-invitation">
         <Hero />
+        <InvitationLetter />
         <SaveTheDate />
         <Events />
         <Closing />

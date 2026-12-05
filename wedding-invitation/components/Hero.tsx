@@ -79,17 +79,23 @@ export default function Hero() {
           <div className="invite-lines-group">
             <p className="invite-line">WITH THE GRACE OF ALMIGHTY ALLAH</p>
             <p className="invite-line">AND THE BLESSINGS OF OUR FAMILIES,</p>
-            <p className="invite-line">WE ARE DELIGHTED TO INVITE YOU TO</p>
-            <p className="invite-line">THE WEDDING CELEBRATIONS OF</p>
+            <p className="invite-line">WE REQUEST THE PLEASURE OF YOUR PRESENCE</p>
+            <p className="invite-line">AT THE WEDDING CELEBRATIONS OF</p>
           </div>
 
           <div className="couple-names-block">
             <div className="hero-name-wipe" id="bride-name-wipe">
-              <h1 className="couple-name gold-foil">{wedding.bride.fullName}</h1>
+              <h1 className="couple-name gold-foil">
+                {wedding.bride.fullName}
+                <span className="hero-degree">{wedding.bride.degree}</span>
+              </h1>
             </div>
             <div className="couple-ampersand" id="hero-ampersand">&amp;</div>
             <div className="hero-name-wipe" id="groom-name-wipe">
-              <h2 className="couple-name gold-foil">{wedding.groom.fullName}</h2>
+              <h2 className="couple-name gold-foil">
+                {wedding.groom.fullName}
+                <span className="hero-degree">{wedding.groom.degree}</span>
+              </h2>
             </div>
           </div>
 
@@ -101,6 +107,8 @@ export default function Hero() {
             <circle cx="65" cy="13" r="2" fill="#c9a15b" />
             <circle cx="155" cy="13" r="2" fill="#c9a15b" />
           </svg>
+
+          <p className="hero-inshaallah">{wedding.inShaAllah}</p>
 
           <div className="hero-cta-box" id="hero-cta-box">
             <a href="#save-the-date" className="btn-gold" id="explore-btn">
