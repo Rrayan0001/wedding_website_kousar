@@ -49,12 +49,6 @@ export default function Events() {
           </div>
         ))}
       </div>
-
-      <p className="presentation-note">
-        <span className="presentation-note-line" aria-hidden="true"></span>
-        {wedding.presentationNote}
-        <span className="presentation-note-line" aria-hidden="true"></span>
-      </p>
     </section>
   );
 }

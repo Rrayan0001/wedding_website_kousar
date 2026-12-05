@@ -14,7 +14,7 @@ export type WeddingEvent = {
 export const wedding = {
   bride: {
     firstName: "Kousar",
-    fullName: "Kousar Fatima",
+    fullName: "Kousar Fathima",
     degree: "M.Com",
     paternalGrand: "Paternal Grand D/o. Late Altaf A.R Anwar Ali Khan Saheb",
     maternalGrand: "Maternal Grand D/o. Late A. Abdul Khuddus Saheb, Srinivasapur",
@@ -49,7 +49,6 @@ export const wedding = {
   valimaDate: "Valima • Sunday, 27th December 2026",
   closingMessage:
     "With the grace of Almighty Allah and the blessings of our families, we await your gracious presence to share in our joy.",
-  presentationNote: "Please avoid presentations",
   compliments: {
     label: "With best compliments from",
     names: ["MD Zabi ur Rahman Khan @ Zeeshan", "A S Saifulla (G A Travels)"],

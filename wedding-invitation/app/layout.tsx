@@ -45,9 +45,9 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "Kousar Fatima & Aleem Khan | Wedding Invitation",
+  title: "Kousar Fathima & Aleem Khan | Wedding Invitation",
   description:
-    "Together with their families, Kousar Fatima and Aleem Khan invite you to their wedding celebrations — Nikah on Thursday, 24 December 2026 at CMA Royal, Bengaluru, and Valima on Sunday, 27 December 2026 at Syed's Convention Hall, Bangarpet.",
+    "Together with their families, Kousar Fathima and Aleem Khan invite you to their wedding celebrations — Nikah on Thursday, 24 December 2026 at CMA Royal, Bengaluru, and Valima on Sunday, 27 December 2026 at Syed's Convention Hall, Bangarpet.",
   openGraph: {
     title: "Kousar & Aleem — Wedding Invitation",
     description:

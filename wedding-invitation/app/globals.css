@@ -1424,28 +1424,6 @@
       transform: translateY(10px);
     }
 
-    .presentation-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin: 26px auto 0;
-      max-width: 330px;
-      font-family: var(--font-display);
-      font-size: 9.5px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--maroon);
-    }
-
-    .presentation-note-line {
-      display: block;
-      width: 30px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    }
-
     .palace-stage {
       position: relative;
       max-width: 380px;

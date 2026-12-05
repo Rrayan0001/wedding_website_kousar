@@ -1,6 +1,6 @@
 # Wedding Invitation — Complete Analysis & Design Documentation
 
-**Couple:** Kousar Fatima weds Aleem Khan  
+**Couple:** Kousar Fathima weds Aleem Khan  
 **Source:** 4 photographs of a physical printed invitation (WhatsApp images, 5 Dec 2026)  
 **Purpose:** Reference document for replicating / adapting the invitation design digitally.
 
@@ -74,7 +74,7 @@ A square, rigid gift-box style invitation. The lid features a large decorative p
 > auspicious occasion of the Wedding Ceremony  
 > of our daughter  
 >
-> **Kousar Fatima** *M.Com*  
+> **Kousar Fathima** *M.Com*  
 >
 > Paternal Grand D/o. Late Altaf A.R Anwar Ali Khan Saheb  
 > Maternal Grand D/o. Late A. Abdul Khuddus Saheb, Srinivasapur  
@@ -187,7 +187,7 @@ REQUEST THE PLEASURE OF YOUR PRESENCE WITH FAMILY ON THE
 AUSPICIOUS OCCASION OF THE WEDDING CEREMONY
 OF OUR DAUGHTER
 
-KOUSAR FATIMA  M.Com
+KOUSAR FATHIMA  M.Com
 Paternal Grand D/o. Late Altaf A.R Anwar Ali Khan Saheb
 Maternal Grand D/o. Late A. Abdul Khuddus Saheb, Srinivasapur
 
@@ -244,7 +244,7 @@ RELATIVES & FRIENDS
 - **QR code** — functional modern element on the details page.
 
 ### Typography
-- **Display/script:** flowery calligraphic serif (e.g. *Great Vibes*, *Pinyon Script*, *Italianno* style) for "Kousar Fatima", "Aleem Khan", "Nikah", "Valima", "With best compliments from".
+- **Display/script:** flowery calligraphic serif (e.g. *Great Vibes*, *Pinyon Script*, *Italianno* style) for "Kousar Fathima", "Aleem Khan", "Nikah", "Valima", "With best compliments from".
 - **Formal serif:** high-contrast Didone/Bodoni style (e.g. *Cormorant Garamond*, *Playfair Display*) for body copy, parents' names, venue names.
 - **Small caps / all caps:** dates, times, "PLEASE AVOID PRESENTATIONS", sponsor names.
 - **Degrees:** small italic serif, superscript-like placement.
@@ -273,7 +273,7 @@ RELATIVES & FRIENDS
 
 | Person | Role / Relation |
 |---|---|
-| Kousar Fatima | Bride, M.Com; daughter of Mrs. & Mr. A. Zafarulla Khan @ Naushad |
+| Kousar Fathima | Bride, M.Com; daughter of Mrs. & Mr. A. Zafarulla Khan @ Naushad |
 | Aleem Khan | Groom, B.Com; son of Janab Naveedulla Khan |
 | A. Zafarulla Khan @ Naushad | Bride's father; retired Sericulture Inspector, Mahalakshmi Layout, Kolar |
 | Mrs. Zafarulla Khan | Bride's mother (host) |
