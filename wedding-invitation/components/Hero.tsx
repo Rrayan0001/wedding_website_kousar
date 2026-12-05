@@ -1,5 +1,6 @@
 import { wedding } from "@/lib/wedding";
 import { StarSparkle } from "@/components/Ornaments";
+import NameWithCapitalA from "@/components/NameWithCapitalA";
 
 export default function Hero() {
   return (
@@ -93,7 +94,7 @@ export default function Hero() {
             <div className="couple-ampersand" id="hero-ampersand">&amp;</div>
             <div className="hero-name-wipe" id="groom-name-wipe">
               <h2 className="couple-name gold-foil">
-                {wedding.groom.fullName}
+                <NameWithCapitalA name={wedding.groom.fullName} />
                 <span className="hero-degree">{wedding.groom.degree}</span>
               </h2>
             </div>

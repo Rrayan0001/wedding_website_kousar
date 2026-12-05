@@ -1,4 +1,5 @@
 import { wedding } from "@/lib/wedding";
+import NameWithCapitalA from "@/components/NameWithCapitalA";
 
 export default function InvitationLetter() {
   return (
@@ -42,7 +43,7 @@ export default function InvitationLetter() {
 
         <div className="letter-couple-block">
           <h3 className="letter-name gold-foil">
-            {wedding.groom.fullName}
+            <NameWithCapitalA name={wedding.groom.fullName} />
             <span className="letter-degree">{wedding.groom.degree}</span>
           </h3>
           <p className="letter-lineage">{wedding.groom.father}</p>

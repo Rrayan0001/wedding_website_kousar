@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { wedding } from "@/lib/wedding";
+import NameWithCapitalA from "@/components/NameWithCapitalA";
 
 /* ─── SVG helpers ───────────────────────────────────────────── */
 function FloralDivider() {
@@ -242,7 +243,7 @@ export default function IntroScreen() {
           <div className="i-names">
             <span className="i-name">{wedding.bride.fullName}</span>
             <span className="i-amp">&amp;</span>
-            <span className="i-name">{wedding.groom.fullName}</span>
+            <NameWithCapitalA name={wedding.groom.fullName} className="i-name" />
           </div>
 
           <p className="i-dates">{wedding.cardDates}</p>

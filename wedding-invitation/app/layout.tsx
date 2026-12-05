@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import {
+  Allura,
   Amiri,
   Cinzel,
   Cormorant_Garamond,
@@ -26,6 +27,13 @@ const greatVibes = Great_Vibes({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-script",
+  display: "swap",
+});
+
+const allura = Allura({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-capital-script",
   display: "swap",
 });
 
@@ -64,7 +72,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${cinzel.variable} ${cormorant.variable} ${greatVibes.variable} ${amiri.variable}`}
+      className={`${cinzel.variable} ${cormorant.variable} ${greatVibes.variable} ${allura.variable} ${amiri.variable}`}
     >
       <body className="locked" suppressHydrationWarning>
         <script
